@@ -1,0 +1,364 @@
+﻿<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="Vyralize - Viral Made Stylish. Explore our digital marketing services: video editing, SEO, web design, branding, photography, and more.">
+  <title>Vyralize | Services - Viral Made Stylish</title>
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <!-- Bootstrap -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+
+  <style>
+    :root {
+      --dark: #0A0A13;
+      --card1: #181828;
+      --card2: #1f2133;
+      --purple: #8E2DE2;
+      --violet: #4A00E0;
+      --accent: #FFD84C;
+      --text: #F5F7FF;
+      --muted: #C9CEE8;
+      --glow: rgba(142,45,226,.4);
+    }
+
+    body {
+      background: linear-gradient(180deg, #080810 0%, #0E1120 100%);
+      color: var(--text);
+      font-family: 'Inter', sans-serif;
+      line-height: 1.8;
+    }
+
+    h1, h2, h3, h4, h5 {
+      font-family: 'Montserrat', sans-serif;
+      letter-spacing: 0.5px;
+    }
+
+    .navbar {
+      background: linear-gradient(90deg, rgba(25,20,50,0.85), rgba(45,25,70,0.85));
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid rgba(255,255,255,0.1);
+      box-shadow: 0 2px 25px rgba(142,45,226,0.25);
+    }
+    .navbar .nav-link {
+      color: #E3E6F5;
+      font-weight: 500;
+      transition: color .3s, text-shadow .3s;
+    }
+    .navbar .nav-link:hover { color: #fff; text-shadow: 0 0 8px var(--violet); }
+    .navbar .nav-link.active { color: var(--accent); text-shadow: 0 0 8px var(--accent); }
+    .navbar-brand .brand-name {
+        font-weight:800; letter-spacing:2px;
+      background:linear-gradient(90deg,#ffffff, #cbd5ff);
+      -webkit-background-clip:text; background-clip:text; color:transparent;
+        font-size:1.25rem;
+        font-family: 'Times New Roman', Times, serif;
+      color: var(--accent); text-shadow: 0 0 8px var(--accent);
+    }
+
+    .header-banner {
+      padding: 110px 0 70px;
+      text-align: center;
+      background: radial-gradient(circle at 80% -10%, rgba(142,45,226,.3), transparent 50%),
+                  radial-gradient(circle at 20% 30%, rgba(100,50,255,.2), transparent 40%);
+    }
+    .header-banner h1 {
+      font-size: clamp(2.3rem, 5vw, 3.8rem);
+      background: linear-gradient(90deg, #fff, #d7d7ff);
+      -webkit-background-clip: text;
+      color: transparent;
+    }
+    .header-banner p {
+      color: var(--muted);
+      max-width: 720px;
+      margin: 1rem auto 0;
+      font-size: 1.05rem;
+    }
+
+    p { color: #E8EAFF; line-height: 1.8; font-size: 1rem; }
+    .text-muted, li { color: var(--muted); line-height: 1.7; font-size: 0.97rem; }
+    ul { padding-left: 1.2rem; margin-top: 0.5rem; }
+    li::marker { color: var(--accent); }
+
+    .card-premium {
+      background: linear-gradient(180deg, var(--card1), var(--card2));
+      border: 1px solid rgba(255,255,255,0.08);
+      border-radius: 14px;
+      color: var(--text);
+      transition: all .3s;
+    }
+    .card-premium:hover {
+      transform: translateY(-6px);
+      box-shadow: 0 10px 40px -15px var(--glow);
+      border-color: var(--violet);
+    }
+    .icon-badge {
+      width: 52px;
+      height: 52px;
+      border-radius: 12px;
+      background: rgba(142,45,226,.15);
+      border: 1px solid rgba(142,45,226,.3);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: #d5baff;
+      font-size: 1.5rem;
+    }
+
+    .section-title {
+      background: linear-gradient(90deg, #ffffff, #b9b9ff);
+      -webkit-background-clip: text;
+      color: transparent;
+      font-weight: 800;
+    }
+
+    .btn-cta {
+      background: linear-gradient(90deg, var(--purple), var(--violet));
+      border: none;
+      color: #fff;
+      box-shadow: 0 4px 25px -10px var(--glow);
+    }
+    .btn-cta:hover { opacity: .9; color: #fff; }
+
+    .cta-band {
+      background: linear-gradient(90deg, var(--purple), var(--violet));
+      border-radius: 18px;
+      color: #fff;
+      text-align: center;
+      padding: 3rem 2rem;
+      margin-top: 4rem;
+      box-shadow: 0 0 30px -8px var(--glow);
+    }
+
+    footer {
+      border-top: 1px solid rgba(255,255,255,0.1);
+      color: var(--muted);
+      text-align: center;
+      padding: 1.5rem 0;
+    }
+
+    .process-step {
+      background: rgba(255,255,255,0.04);
+      border: 1px solid rgba(255,255,255,0.08);
+      border-radius: 12px;
+      padding: 1.2rem;
+      transition: background .3s;
+      color: #E8EAFF;
+    }
+    .process-step:hover { background: rgba(255,255,255,0.08); }
+  </style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar navbar-expand-lg py-3 sticky-top">
+  <div class="container">
+    <a class="navbar-brand d-flex align-items-center gap-2" href="index.html">
+      <img src="logo.PNG" width="42" height="42" class="rounded" alt="Vyralize logo">
+      <span class="brand-name">Vyralize</span>
+    </a>
+    <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#nav"><span class="navbar-toggler-icon"></span></button>
+    <div id="nav" class="collapse navbar-collapse">
+      <ul class="navbar-nav ms-auto gap-lg-3">
+        <li class="nav-item"><a href="index.html" class="nav-link">Home</a></li>
+        <li class="nav-item"><a href="services.html" class="nav-link active">Services</a></li>
+        <li class="nav-item"><a href="about.html" class="nav-link">About</a></li>
+        <li class="nav-item"><a href="index.html#contact" class="nav-link">Contact</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- HEADER -->
+<header class="header-banner">
+  <div class="container">
+    <h1>Our Digital Marketing Services</h1>
+    <p>Vyralize — where creativity meets conversion. We turn ideas into viral, stylish campaigns that connect, engage, and perform.</p>
+  </div>
+</header>
+
+<!-- SERVICES -->
+<section class="py-5">
+  <div class="container">
+    <div class="row g-4 service-row">
+
+      <div class="col-md-6 col-lg-4 service-card">
+        <div class="card card-premium p-4 h-100">
+          <div class="d-flex align-items-center gap-3 mb-3">
+            <span class="icon-badge"><i class="bi bi-scissors"></i></span>
+            <h5 class="mb-0">Video Editing</h5>
+          </div>
+          <p>Professional storytelling edits — transitions, sound sync, and effects that go viral.</p>
+          <ul>
+            <li>Instagram Reels, YouTube Shorts</li>
+            <li>Corporate Videos, Ad Trailers</li>
+          </ul>
+          <a href="index.html#contact" class="btn btn-sm btn-cta">Get Quote</a>
+        </div>
+      </div>
+
+      <div class="col-md-6 col-lg-4 service-card">
+        <div class="card card-premium p-4 h-100">
+          <div class="d-flex align-items-center gap-3 mb-3">
+            <span class="icon-badge"><i class="bi bi-window"></i></span>
+            <h5 class="mb-0">Website Designing</h5>
+          </div>
+          <p>Modern, responsive, SEO-optimized websites built to impress and convert.</p>
+          <ul>
+            <li>Corporate Portfolios</li>
+            <li>E-commerce & Landing Pages</li>
+          </ul>
+          <a href="index.html#contact" class="btn btn-sm btn-cta">Discuss Project</a>
+        </div>
+      </div>
+
+      <div class="col-md-6 col-lg-4 service-card">
+        <div class="card card-premium p-4 h-100">
+          <div class="d-flex align-items-center gap-3 mb-3">
+            <span class="icon-badge"><i class="bi bi-graph-up-arrow"></i></span>
+            <h5 class="mb-0">SEO & SMO</h5>
+          </div>
+          <p>Get found online with powerful search and social optimization strategies.</p>
+          <ul>
+            <li>Keyword Strategy & Analytics</li>
+            <li>On-Page, Off-Page SEO, Social Boost</li>
+          </ul>
+          <a href="index.html#contact" class="btn btn-sm btn-cta">Boost My Ranking</a>
+        </div>
+      </div>
+
+      <div class="col-md-6 col-lg-4 service-card">
+        <div class="card card-premium p-4 h-100">
+          <div class="d-flex align-items-center gap-3 mb-3">
+            <span class="icon-badge"><i class="bi bi-palette"></i></span>
+            <h5 class="mb-0">Branding & Logo Design</h5>
+          </div>
+          <p>Stylish, unique, and memorable identities that define your digital presence.</p>
+          <ul>
+            <li>Logo Concepts & Style Guides</li>
+            <li>Business Cards, Brand Kits</li>
+          </ul>
+          <a href="index.html#contact" class="btn btn-sm btn-cta">Start Branding</a>
+        </div>
+      </div>
+
+      <div class="col-md-6 col-lg-4 service-card">
+        <div class="card card-premium p-4 h-100">
+          <div class="d-flex align-items-center gap-3 mb-3">
+            <span class="icon-badge"><i class="bi bi-camera"></i></span>
+            <h5 class="mb-0">Photography & Videography</h5>
+          </div>
+          <p>From cinematic shoots to crisp product photos — make every frame viral.</p>
+          <ul>
+            <li>Product, Fashion, Corporate Shoots</li>
+            <li>Event Coverage & Social Clips</li>
+          </ul>
+          <a href="index.html#contact" class="btn btn-sm btn-cta">Book Shoot</a>
+        </div>
+      </div>
+
+      <div class="col-md-6 col-lg-4 service-card">
+        <div class="card card-premium p-4 h-100">
+          <div class="d-flex align-items-center gap-3 mb-3">
+            <span class="icon-badge"><i class="bi bi-megaphone"></i></span>
+            <h5 class="mb-0">Content & Campaign Strategy</h5>
+          </div>
+          <p>Plan, create, and execute viral campaigns tailored to your target audience.</p>
+          <ul>
+            <li>Ad Creatives, Copywriting</li>
+            <li>Influencer & Social Campaigns</li>
+          </ul>
+          <a href="index.html#contact" class="btn btn-sm btn-cta">Let’s Go Viral</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PROCESS -->
+<section class="py-5">
+  <div class="container text-center">
+    <h2 class="section-title mb-3">Our Process</h2>
+    <p class="text-muted mb-5" style="color: #C9CEE8 !important;">We keep it simple, fast, and results-driven. From idea to viral execution — here’s how Vyralize makes it happen:</p>
+    <div class="row g-4 process-row">
+      <div class="col-md-3 col-6"><div class="process-step"><h4>01</h4><p>Ideate & Research</p></div></div>
+      <div class="col-md-3 col-6"><div class="process-step"><h4>02</h4><p>Design & Create</p></div></div>
+      <div class="col-md-3 col-6"><div class="process-step"><h4>03</h4><p>Optimize & Launch</p></div></div>
+      <div class="col-md-3 col-6"><div class="process-step"><h4>04</h4><p>Analyze & Scale</p></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<div class="container">
+  <div class="cta-band animate-cta">
+    <h3 class="fw-bold">Let’s Make Your Brand Vyral!</h3>
+    <p class="text-white-50 mb-3">Partner with Vyralize to bring your brand to life — viral made stylish.</p>
+    <a href="index.html#contact" class="btn btn-light px-4 fw-semibold">Start Your Project</a>
+  </div>
+</div>
+
+<footer class="mt-5">
+  © <span id="year"></span> Vyralize — Viral Made Stylish. All Rights Reserved.
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+
+<script>
+  document.getElementById('year').textContent = new Date().getFullYear();
+  gsap.registerPlugin(ScrollTrigger);
+
+  // Header animation
+  gsap.from(".header-banner h1", { y: 50, opacity: 0, duration: 1, ease: "power3.out" });
+  gsap.from(".header-banner p", { y: 40, opacity: 0, duration: 1.2, delay: 0.3, ease: "power3.out" });
+
+  // Navbar fade-in
+  gsap.from(".navbar", { y: -50, opacity: 0, duration: 1, ease: "power2.out" });
+
+  // Service cards animation
+  gsap.from(".service-card", {
+    scrollTrigger: {
+      trigger: ".service-row",
+      start: "top 85%"
+    },
+    y: 60,
+    opacity: 0,
+    duration: 1,
+    stagger: 0.2,
+    ease: "power2.out"
+  });
+
+  // Process steps animation
+  gsap.from(".process-step", {
+    scrollTrigger: {
+      trigger: ".process-row",
+      start: "top 80%"
+    },
+    scale: 0.8,
+    opacity: 0,
+    duration: 0.8,
+    stagger: 0.15,
+    ease: "back.out(1.7)"
+  });
+
+  // CTA section animation
+  gsap.from(".animate-cta", {
+    scrollTrigger: {
+      trigger: ".cta-band",
+      start: "top 90%"
+    },
+    y: 100,
+    opacity: 0,
+    duration: 1.2,
+    ease: "power3.out"
+  });
+</script>
+
+</body>
+</html>
